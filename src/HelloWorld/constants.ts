@@ -1,5 +1,5 @@
-// Change any of these to update your video live.
+import { ERASED_BRAND } from "../brand";
 
-export const COLOR_1 = "#86A8E7";
+export const COLOR_1 = ERASED_BRAND.colors.accent;
 
-export const FONT_FAMILY = "SF Pro Text, Helvetica, Arial, sans-serif";
+export const FONT_FAMILY = `${ERASED_BRAND.fonts.serif}, Georgia, serif`;
