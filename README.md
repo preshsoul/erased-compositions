@@ -18,6 +18,7 @@ This repo now includes Episode 01 production data for the Antonio Meucci story:
 - `src/episode01-data.ts`: take text, shot plan, and audio notes
 - `scripts/generate-elevenlabs-vo.py`: ElevenLabs helper for narration takes
 - `EP01-production.md`: practical next-step guide for assembly
+- `IMPLEMENTATION-SPEC.md`: production-safe visual/audio/editorial rules
 
 Downloaded stills currently live in `public/images`. The branded insert comps stay in
 `src/compositions`.

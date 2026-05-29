@@ -44,36 +44,36 @@ export const EP01_SHOT_PLAN = [
     takeId: "T01",
     assets: [
       "images/USPTO_Telephone_Patent_No._174465.jpg",
-      "images/USPTO_Telephone_Patent_No._174465.jpg",
+      "images/Official federal record.jpeg",
       "images/Meucci.jfif",
     ],
     labels: [
       "U.S. Patent Office, 1866",
-      "Bell patent no. 174,465",
+      "Federal record / filing context",
       "Antonio Meucci portrait",
     ],
-    notes: "Open on the Patent Office feel, pivot into Bell's patent, then reveal Meucci.",
+    notes: "Open on the Patent Office feel, pivot into filing context, then reveal Meucci.",
   },
   {
     takeId: "T02",
     assets: [
-      "images/USPTO_Telephone_Patent_No._174465.jpg",
-      "images/Garibaldi_Memorial,_Tompkins_Avenue,_corner_Chestnut,_Staten_Island_(NYPL_b13668355-482657).jpg",
+      "images/Bell telephone set.jpg",
+      "images/Garibaldi_meucci_house_2008_07_20.jpg",
       "images/Meucci.jfif",
     ],
     labels: [
-      "Bell patent no. 174,465",
-      "Garibaldi Memorial / cottage, 1937",
+      "Bell becomes the public face",
+      "Garibaldi-Meucci House exterior",
       "Antonio Meucci portrait",
     ],
-    notes: "Use the memorial/cottage shot on the death line.",
+    notes: "Move from Bell's public image to the house and Meucci's death line.",
   },
   {
     takeId: "T03",
     assets: [
       "images/Teatro_della_Pergola.jfif",
       "images/Teatro_della_Pergola.jfif",
-      "images/Teatro_della_Pergola.jfif",
+      "images/1855_Teatro_de_Tacon_y_parte_del_Paseo_de_Isabel_II_Habana_Cuba.jpg",
     ],
     labels: [
       "Teatro della Pergola exterior",
@@ -85,26 +85,26 @@ export const EP01_SHOT_PLAN = [
   {
     takeId: "T04",
     assets: [
-      "images/Teatro_della_Pergola.jfif",
-      "images/Meucci.jfif",
+      "images/Meucci 1858 Anti-Sidetone circuit.jpeg",
+      "images/Leco-d-italia.jpg",
     ],
     labels: [
-      "Teatro Tacon / Havana, 1855",
-      "Antonio Meucci portrait",
+      "Meucci circuit study",
+      "Italian press / Meucci image",
     ],
-    notes: "Shift from theatre context into inventor close-up.",
+    notes: "Shift from early technical experimentation into inventor identity.",
   },
   {
     takeId: "T05",
     assets: [
       "images/Garibaldi_meucci_house_2008_07_20.jpg",
       "images/Garibaldi_Memorial,_Tompkins_Avenue,_corner_Chestnut,_Staten_Island_(NYPL_b13668355-482657).jpg",
-      "images/Meucci.jfif",
+      "images/Meucci 1858 Anti-Sidetone circuit.jpeg",
     ],
     labels: [
       "Garibaldi-Meucci House exterior",
       "Garibaldi Memorial / cottage, 1937",
-      "Antonio Meucci portrait",
+      "Meucci circuit study",
     ],
     notes: "Ground the teletrofono section in the house.",
   },
@@ -125,12 +125,12 @@ export const EP01_SHOT_PLAN = [
   {
     takeId: "T07",
     assets: [
-      "images/USPTO_Telephone_Patent_No._174465.jpg",
+      "images/Official federal record.jpeg",
       "images/Western Unon office 1975.jpg",
       "images/Western Union operating room, 1875.png",
     ],
     labels: [
-      "U.S. Patent Office, 1866",
+      "Federal record / caveat context",
       "Western Union building exterior",
       "Western Union operating room, 1875",
     ],
@@ -140,39 +140,39 @@ export const EP01_SHOT_PLAN = [
     takeId: "T08",
     assets: [
       "images/USPTO_Telephone_Patent_No._174465.jpg",
-      "images/Portrait_of_Alexander_Graham_Bell.jpg",
+      "images/Drawing by Alexander Graham Bell, 1876..jpg",
     ],
     labels: [
       "Bell patent no. 174,465",
-      "Alexander Graham Bell portrait",
+      "Bell drawing / 1876",
     ],
     notes: "Hard punch into Bell's patent date.",
   },
   {
     takeId: "T09",
     assets: [
-      "images/USPTO_Telephone_Patent_No._174465.jpg",
-      "images/Portrait_of_Alexander_Graham_Bell.jpg",
-      "images/Portrait_of_Alexander_Graham_Bell.jpg",
+      "images/United States vs American Bell.jpeg",
+      "images/Old_Supreme_Court_Chamber_(LOC).jpg",
+      "images/Replica Bell Iron box experimental telephone.jpg",
     ],
     labels: [
-      "Bell patent no. 174,465",
-      "Courtroom engraving, 1870",
-      "Alexander Graham Bell portrait",
+      "United States vs. American Bell Telephone",
+      "Old Supreme Court Chamber",
+      "Bell experimental telephone",
     ],
-    notes: "Use doc-style framing and keep Bell visually dominant here.",
+    notes: "Use legal imagery and Bell-era hardware to show a contested telephone story.",
   },
   {
     takeId: "T10",
     assets: [
-      "images/Garibaldi_Memorial,_Tompkins_Avenue,_corner_Chestnut,_Staten_Island_(NYPL_b13668355-482657).jpg",
-      "images/Meucci.jfif",
-      "images/Meucci.jfif",
+      "images/Supreme_Court_of_the_United_States_-_Waite_Court_-_c.1882_-_(1882-1887).jpg",
+      "images/Leco-d-italia.jpg",
+      "images/Leco-d-italia.jpg",
     ],
     labels: [
-      "Our overworked Supreme Court, 1885",
-      "Garibaldi Memorial / cottage, 1937",
-      "Antonio Meucci portrait",
+      "Waite Court / c.1882-1887",
+      "Italian press / Meucci image",
+      "Italian press / Meucci image",
     ],
     notes: "Save a still hold for the death line and drop the score.",
   },
@@ -188,14 +188,14 @@ export const EP01_SHOT_PLAN = [
   {
     takeId: "T12",
     assets: [
-      "images/H.Res.269 text.jpeg",
-      "images/Portrait_of_Alexander_Graham_Bell.jpg",
-      "images/Meucci.jfif",
+      "images/H.Res.269.text2.jpeg",
+      "images/Bell telephone set.jpg",
+      "images/Leco-d-italia.jpg",
     ],
     labels: [
-      "H.Res. 269 text",
-      "Alexander Graham Bell portrait",
-      "Antonio Meucci portrait",
+      "Congressional Record remarks",
+      "Bell telephone set",
+      "Italian press / Meucci image",
     ],
     notes: "Highlight the key sentence, then cut back to Bell.",
   },
@@ -203,25 +203,25 @@ export const EP01_SHOT_PLAN = [
     takeId: "T13",
     assets: [
       "images/Garibaldi_meucci_house_2008_07_20.jpg",
-      "images/USPTO_Telephone_Patent_No._174465.jpg",
-      "images/Meucci.jfif",
+      "images/Official federal record.jpeg",
+      "images/Leco-d-italia.jpg",
     ],
     labels: [
       "Garibaldi-Meucci House exterior",
-      "Bell patent no. 174,465",
-      "Antonio Meucci portrait",
+      "Federal record / alternate path",
+      "Italian press / Meucci image",
     ],
     notes: "Use the house as the emotional base for the counterfactual.",
   },
   {
     takeId: "T14",
     assets: [
-      "images/Meucci.jfif",
+      "images/Leco-d-italia.jpg",
       "images/Portrait_of_Alexander_Graham_Bell.jpg",
       "images/Drawing by Alexander Graham Bell, 1876..jpg",
     ],
     labels: [
-      "Antonio Meucci portrait",
+      "Italian press / Meucci image",
       "Alexander Graham Bell portrait",
       "Bell at long-distance line opening",
     ],
@@ -244,14 +244,14 @@ export const EP01_SHOT_PLAN = [
   {
     takeId: "T16",
     assets: [
-      "images/Meucci.jfif",
+      "images/Leco-d-italia.jpg",
       "images/Garibaldi_meucci_house_2008_07_20.jpg",
     ],
     labels: [
-      "Antonio Meucci portrait",
+      "Italian press / Meucci image",
       "Garibaldi-Meucci House exterior",
     ],
-    notes: "Slow fade to the title or end card.",
+    notes: "Hold the house briefly, then transition into the dedicated ERASED end card.",
   },
 ] as const;
 
@@ -261,4 +261,43 @@ export const EP01_AUDIO_NOTES = [
   "Keep intentional pauses after the caveat expires, after Meucci's death, and after the congressional quote.",
   "Use a low ambient bed under most of the piece and drop to near-silence after the death line.",
   "Use the rotary phone motif only at the open and close so it feels intentional.",
+  "T08, T09, and T16 carry extra editorial tail room so their closing holds do not clip.",
 ] as const;
+
+const WORDS_PER_MINUTE = 157;
+const FPS = 25;
+const EP01_EDITORIAL_TAIL_PADDING: Partial<Record<keyof typeof EP01_TAKES, number>> = {
+  T08: 20,
+  T09: 48,
+  T16: 208,
+};
+
+export const takeDurationInFrames = (takeId: keyof typeof EP01_TAKES) => {
+  const text = EP01_TAKES[takeId];
+  const words = text.trim().split(/\s+/).length;
+  const seconds = Math.max(4.5, (words / WORDS_PER_MINUTE) * 60 + 0.9);
+  return Math.round(seconds * FPS) + (EP01_EDITORIAL_TAIL_PADDING[takeId] ?? 0);
+};
+
+/**
+ * Return the duration of a take in frames, preferring transcript-derived
+ * timing when available. Falls back to the WPM estimate from
+ * `takeDurationInFrames` when no transcript is loaded.
+ *
+ * Importing this from `ep01-transcripts.ts` would create a circular
+ * dependency, so we accept the transcript duration getter as a parameter.
+ */
+export const transcriptTakeDurationInFrames = (
+  takeId: keyof typeof EP01_TAKES,
+  transcriptDurationSeconds: number | null,
+): number => {
+  if (transcriptDurationSeconds !== null && transcriptDurationSeconds > 0) {
+    // Transcript duration is raw speech time — add padding for editorial
+    // breathing room and tail holds (same tail padding as WPM path).
+    const padding = EP01_EDITORIAL_TAIL_PADDING[takeId] ?? 0;
+    const padded = transcriptDurationSeconds + 1.2 + padding / FPS;
+    return Math.round(padded * FPS);
+  }
+  // Fallback to WPM estimate
+  return takeDurationInFrames(takeId);
+};

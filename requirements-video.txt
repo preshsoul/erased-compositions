@@ -1,0 +1,3 @@
+openai-whisper
+whisper-timestamped
+ffmpeg-python

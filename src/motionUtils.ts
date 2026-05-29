@@ -1,51 +1,64 @@
 /**
  * ERASED — Shared Motion Utilities
- * Film grain, scanlines, chromatic aberration, stagger math, noise fields.
- * Import these into any composition for atmosphere and texture.
+ *
+ * Re-exports from src/motion/ for backward compatibility.
+ * New code should import directly from:
+ *   - src/motion/tokens    (DURATION, DISTANCE, OPACITY, SCALE, SPRING, FPS)
+ *   - src/motion/easings   (easeOutExpo, easeInOutCubic, etc.)
+ *   - src/motion/presets   (fadeIn, slideUpIn, kenBurns, stagger, etc.)
+ *
+ * Texture helpers (grain, scanlines, vignette, glitch) remain here.
  */
 
-import { interpolate, SpringConfig } from "remotion";
+import type { SpringConfig } from "remotion";
 
-// ─── Easing helpers ─────────────────────────────────────────────────
-export const easeOutExpo = (t: number) => (t === 1 ? 1 : 1 - Math.pow(2, -10 * t));
-export const easeInOutCubic = (t: number) =>
-  t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-export const easeOutBack = (t: number) => {
-  const c1 = 1.70158;
-  const c3 = c1 + 1;
-  return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2);
-};
+// Local imports needed by slideUpReveal (re-exports can't be used in the same module)
+import { easeOutExpo } from "./motion/easings";
+import { progress } from "./motion/presets";
 
-// ─── Stagger calculator ─────────────────────────────────────────────
-export const stagger = (
-  index: number,
-  total: number,
-  opts: { spread?: number; offset?: number } = {}
-) => {
-  const { spread = 4, offset = 0 } = opts;
-  return offset + index * spread;
-};
+// Re-export from motion/ (use these as the canonical source)
+export {
+  easeOutExpo,
+  easeInOutCubic,
+  easeOutBack,
+  easeOutQuart,
+  easeInOutSine,
+  easeInExpo,
+  easeLinear,
+  easeDocumentaryEntrance,
+} from "./motion/easings";
 
-// ─── Progress helper with clamped interpolation ─────────────────────
-export const progress = (
-  frame: number,
-  start: number,
-  duration: number
-): number =>
-  interpolate(frame, [start, start + duration], [0, 1], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-  });
+export {
+  DURATION,
+  DISTANCE,
+  OPACITY,
+  SCALE,
+  FPS as MOTION_FPS,
+} from "./motion/tokens";
 
-// ─── Cinematic spring presets ───────────────────────────────────────
+export {
+  fadeIn,
+  slideUpIn,
+  slideLeftIn,
+  slideRightIn,
+  scaleUpIn,
+  documentaryEntrance,
+  fadeOut,
+  slideDownOut,
+  kenBurns,
+  breathe,
+  stagger,
+  progress,
+  typewriterOpacity,
+  springValue,
+  remap,
+} from "./motion/presets";
+
+// ─── Legacy spring presets (re-exported from tokens, kept for back-compat) ─
 export const SPRINGS = {
-  /** Slow, heavy, deliberate — for titles and hero elements */
   heavy: { damping: 200, stiffness: 60, mass: 1.4, overshootClamping: true } as SpringConfig,
-  /** Confident entry with micro-settle */
   confident: { damping: 28, stiffness: 120, mass: 0.8, overshootClamping: false } as SpringConfig,
-  /** Snappy mechanical feel */
   mechanical: { damping: 22, stiffness: 180, mass: 0.6, overshootClamping: true } as SpringConfig,
-  /** Elastic, breathing — for organic elements */
   breathing: { damping: 14, stiffness: 60, mass: 1.2, overshootClamping: false } as SpringConfig,
 } as const;
 
@@ -122,21 +135,9 @@ export const glitchOffset = (
   return Math.round(seededNoise(frame * 13.7) * maxPx * (1 - t));
 };
 
-// ─── Typewriter stagger (for word-by-word or char-by-char reveals) ─
-export const typewriterOpacity = (
-  frame: number,
-  index: number,
-  opts: { framesPerUnit?: number; holdFrames?: number; offset?: number } = {}
-): number => {
-  const { framesPerUnit = 3, holdFrames = 2, offset = 0 } = opts;
-  const start = offset + index * framesPerUnit;
-  return interpolate(frame, [start, start + holdFrames], [0, 1], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-  });
-};
-
 // ─── Y-translate reveal (slide up into place) ──────────────────────
+// Note: this is the only legacy helper not covered by the motion/presets
+// slideUpIn — it returns {opacity, translateY} directly.
 export const slideUpReveal = (
   frame: number,
   start: number,
@@ -150,7 +151,3 @@ export const slideUpReveal = (
     translateY: (1 - eased) * distance,
   };
 };
-
-// ─── Scale pulse (subtle breathing) ────────────────────────────────
-export const breathe = (frame: number, amplitude: number = 0.005, speed: number = 0.04): number =>
-  1 + Math.sin(frame * speed * Math.PI * 2) * amplitude;

@@ -1,9 +1,9 @@
-import json
 import os
 import pathlib
+import json
 import requests
 
-VOICE_ID = "onwK4e9ZLuTAKqWW03F9"
+DEFAULT_VOICE_ID = "onwK4e9ZLuTAKqWW03F9"
 MODEL_ID = "eleven_multilingual_v2"
 OUTPUT_FORMAT = "mp3_44100_128"
 
@@ -30,7 +30,9 @@ TAKES = {
 def main() -> None:
     api_key = os.environ.get("ELEVENLABS_API_KEY")
     if not api_key:
-      raise SystemExit("Set ELEVENLABS_API_KEY before running this script.")
+        raise SystemExit("Set ELEVENLABS_API_KEY before running this script.")
+
+    voice_id = os.environ.get("ELEVENLABS_VOICE_ID", DEFAULT_VOICE_ID)
 
     out_dir = pathlib.Path("public") / "ep01" / "audio"
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -39,7 +41,7 @@ def main() -> None:
 
     for take_id, text in TAKES.items():
         response = requests.post(
-            f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}",
+            f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}",
             params={"output_format": OUTPUT_FORMAT},
             headers={
                 "xi-api-key": api_key,
@@ -55,7 +57,12 @@ def main() -> None:
             },
             timeout=120,
         )
-        response.raise_for_status()
+        if not response.ok:
+            detail = response.text[:1000]
+            raise SystemExit(
+                f"ElevenLabs request failed for {take_id} with status "
+                f"{response.status_code} using voice {voice_id}.\n{detail}"
+            )
 
         output_file = out_dir / f"{take_id}.mp3"
         output_file.write_bytes(response.content)
@@ -65,6 +72,7 @@ def main() -> None:
     manifest_path = out_dir / "manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     print(f"Wrote {manifest_path}")
+    print(f"Voice used: {voice_id}")
 
 
 if __name__ == "__main__":
