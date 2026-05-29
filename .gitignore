@@ -9,6 +9,7 @@ build
 .opencode/
 skills-lock.json
 temp/
+.next/
 
 # Ignore the output video from Git but not videos you import into src/.
 out

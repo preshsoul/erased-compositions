@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --font-serif: 'IBM Plex Serif', Georgia, serif;
+  --font-condensed: 'IBM Plex Sans Condensed', system-ui, sans-serif;
+  --color-bg: #0A0A0A;
+  --color-bg-secondary: #111111;
+  --color-accent: #C0392B;
+  --color-accent-dark: #922B21;
+  --color-text-primary: #F5F5F0;
+  --color-text-secondary: #A8A8A0;
+  --color-text-muted: #5C5C58;
+}
+
+body {
+  font-family: var(--font-serif);
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+}
