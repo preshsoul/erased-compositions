@@ -1,3 +1,5 @@
 openai-whisper
 whisper-timestamped
 ffmpeg-python
+python-certifi-win32
+pip-system-certs
